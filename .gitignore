@@ -1,0 +1,9 @@
+# Arquivos de origem (grandes ou internos) que não vão para o site
+*.zip
+*.docx
+~$*
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
